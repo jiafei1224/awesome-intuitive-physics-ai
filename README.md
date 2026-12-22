@@ -164,6 +164,10 @@ ICLR, 2020. [[Paper]](https://papers.nips.cc/paper/2018/file/842424a1d0595b76ec4
 *Rama Krishna Kandukuri, Jan Achterhold, Michael Moeller, and Joerg Stueckler* <br>
 IJCV, 2022. [[Paper]](https://link.springer.com/article/10.1007/s11263-021-01493-5) [[Code]](https://github.com/pulkitag/pyphy-engine)
 
+* **Zero-shot World Models Are Developmentally Efficient Learners** <br>
+*Khai Loong Aw, Klemen Kotar, Wanhee Lee, Seungwoo Kim, Khaled Jedoui, Rahul Venkatesh, Lilian Naing Chen, Michael C. Frank, and Daniel L. K. Yamins* <br>
+arXiv, 2026. [[Paper]](https://arxiv.org/abs/2604.10333) [[Code]](https://github.com/awwkl/ZWM)
+
 ### <a name="causalreasoning"></a> Causal Reasoning
 
 * **Probing physics knowledge using tools from developmental psychology** <br>
